@@ -10,3 +10,5 @@ Mousing over the icons gives you a description of each one:
 * Config Editor
 * Loclist Editor
 * Prefs screen
+
+Each program returns to this menu after finishing a task.
