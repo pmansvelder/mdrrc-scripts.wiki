@@ -21,3 +21,7 @@ Ik heb de installatie onder Windows 7 als volgt uitgevoerd:
 
 Screenshots windows:
 
+![Config Editor](https://github.com/pmansvelder/mdrrc-scripts/blob/master/screenshots/config_editor_win.png)
+![Loclist Editor](https://github.com/pmansvelder/mdrrc-scripts/blob/master/screenshots/loclist_editor_win.png)
+![Main Menu](https://github.com/pmansvelder/mdrrc-scripts/blob/master/screenshots/main_menu_win.png)
+
