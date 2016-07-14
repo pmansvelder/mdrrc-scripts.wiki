@@ -16,4 +16,8 @@ Ik heb de installatie onder Windows 7 als volgt uitgevoerd:
 1. Sluit de centrale aan met de USB kabel en wacht tot de driver geinstalleerd is (dit ging bij mij automatisch)
 1. Kijk bij Apparaatbeheer onder 'Poorten (COM en LPT)' onder welke compoort de centrale is aangesloten
 1. Ga weer terug naar de directory en start het menu op door menu.py op te starten
-1. Klik op het meest rechtse icoon en voer bij 'poortnaam' de naam van de compoort in
+1. Klik op het meest rechtse icoon en voer bij 'poortnaam' de naam van de compoort in, en bewaar de instellingen
+1. Je kunt nu een van de programma's starten
+
+Screenshots windows:
+
