@@ -15,7 +15,7 @@ Ik heb de installatie onder Windows 7 als volgt uitgevoerd:
 1. Download de zipfile van deze site (onder 'code') en pak deze uit in een directory.
 1. Ga naar deze directory en start het script 'install.bat', dit is een eenmalige actie.
 1. Ga naar Start -> Apparaten en Printers -> Bestand -> Apparaatbeheer 
-1. Sluit de centrale aan met de USB kabel en wacht tot de driver geinstalleerd is (dit ging bij mij automatisch)
+1. Sluit de centrale aan met de USB kabel en wacht tot de driver geinstalleerd is (dit ging bij mij automatisch), het device heet '**STM32 Virtual COM poort**', driver is te downloaden onder http://www.navmantech.com/aumarketing/EDM/Support/Magellan/VCP_V1.3.1_Setup_x64.exe
 1. Kijk bij Apparaatbeheer onder 'Poorten (COM en LPT)' onder welke compoort de centrale is aangesloten
 1. Ga weer terug naar de directory en start het menu op door menu.py op te starten
 1. Klik op het meest rechtse icoon en voer bij 'poortnaam' de naam van de compoort in, en bewaar de instellingen
