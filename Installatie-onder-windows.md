@@ -2,15 +2,17 @@ Ik heb de installatie onder Windows 7 als volgt uitgevoerd:
 
 1. Installeer python 2.7: https://www.python.org/downloads/release/python-2712/
 1. Installeer wxpython 3.0: http://downloads.sourceforge.net/wxpython/wxPython3.0-win64-3.0.2.0-py27.exe
-1. Installeer pyserial: https://pypi.python.org/pypi/pyserial/ (hiervoor heb je waarschijnlijk 7zip nodig om de .tar.gz file uit te pakken)
-1. Installeer gettext: https://github.com/mlocati/gettext-iconv-windows
+
 
 1. Ga naar Start -> Computer -(rechtermuisklijk)-> Eigenschappen -> Geavanceerde systeeminstellingen en klik op de knop 'Omgevingsvariabelen'
 1. Zoek bij de onderste lijst naar de variabele 'Path', selecteer deze en klik op 'Bewerken'
 1. Voeg aan het eind van 'Waarde van variabele' de tekst **;C:\Python27** toe
 1. Sluit dit venster
 
-1. Download de tarball van github en pak deze uit in een directory.
+1. Installeer pyserial: https://pypi.python.org/pypi/pyserial/ en download de .tar.gz file, hiervoor heb je waarschijnlijk 7zip nodig om de .tar.gz file uit te pakken. Na uitpakken open je een command ('DOS') venster, ga naar de uitgepakte directory, en geeft het commando '**python setup.py install**'
+1. Installeer gettext: https://github.com/mlocati/gettext-iconv-windows
+
+1. Download de zipfile van deze site (onder 'code') en pak deze uit in een directory.
 1. Ga naar deze directory en start het script 'install.bat', dit is een eenmalige actie.
 1. Ga naar Start -> Apparaten en Printers -> Bestand -> Apparaatbeheer 
 1. Sluit de centrale aan met de USB kabel en wacht tot de driver geinstalleerd is (dit ging bij mij automatisch)
