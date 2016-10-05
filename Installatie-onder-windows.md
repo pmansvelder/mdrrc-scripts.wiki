@@ -3,7 +3,7 @@ Onderstaande stappen zijn alleen nodig als je zelf aan de code wilt sleutelen!
 
 ================================================================================================================
 
-Om de 'source' van het programma te installeren ga je als volgt te werk:
+Om de 'source' van het programma te installeren ga je als volgt te werk (gebaseerd op windows 7):
 
 1. Installeer python 2.7: https://www.python.org/downloads/release/python-2712/
 1. Installeer wxpython 3.0: http://downloads.sourceforge.net/wxpython/wxPython3.0-win64-3.0.2.0-py27.exe
