@@ -1,4 +1,12 @@
 Je kunt de software downloaden van 'http://bakmans.home.xs4all.nl/', dit is een zipfile met daarin het programma 'menu.exe'.
+
+
+Screenshots windows:
+
+![Main Menu](https://github.com/pmansvelder/mdrrc-scripts/blob/master/screenshots/main_menu_win.png)
+![Config Editor](https://github.com/pmansvelder/mdrrc-scripts/blob/master/screenshots/config_editor_win.png)
+![Loclist Editor](https://github.com/pmansvelder/mdrrc-scripts/blob/master/screenshots/loclist_editor_win.png)
+
 Onderstaande stappen zijn alleen nodig als je zelf aan de code wilt sleutelen!
 
 ================================================================================================================
@@ -26,8 +34,3 @@ Om de 'source' van het programma te installeren ga je als volgt te werk (gebasee
 1. Klik op het meest rechtse icoon en voer bij 'poortnaam' de naam van de compoort in, en bewaar de instellingen
 1. Je kunt nu een van de programma's starten
 
-Screenshots windows:
-
-![Main Menu](https://github.com/pmansvelder/mdrrc-scripts/blob/master/screenshots/main_menu_win.png)
-![Config Editor](https://github.com/pmansvelder/mdrrc-scripts/blob/master/screenshots/config_editor_win.png)
-![Loclist Editor](https://github.com/pmansvelder/mdrrc-scripts/blob/master/screenshots/loclist_editor_win.png)
