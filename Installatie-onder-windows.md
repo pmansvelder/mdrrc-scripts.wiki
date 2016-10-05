@@ -12,7 +12,7 @@ Ik heb de installatie onder Windows 7 als volgt uitgevoerd:
 1. Installeer pyserial: https://pypi.python.org/pypi/pyserial/ en download de .tar.gz file, hiervoor heb je waarschijnlijk 7zip nodig om de .tar.gz file uit te pakken. Na uitpakken open je een command ('DOS') venster, ga naar de uitgepakte directory, en geeft het commando '**python setup.py install**'
 1. Installeer gettext: https://github.com/mlocati/gettext-iconv-windows
 
-1. Download de zipfile van deze site (onder 'code') en pak deze uit in een directory.
+1. Download de zipfile van deze site (onder 'https://github.com/pmansvelder/mdrrc-scripts/') en pak deze uit in een directory.
 1. Ga naar deze directory en start het script 'install.bat', dit is een eenmalige actie.
 1. Ga naar Start -> Apparaten en Printers -> Bestand -> Apparaatbeheer 
 1. Sluit de centrale aan met de USB kabel en wacht tot de driver geinstalleerd is (dit ging bij mij automatisch), het device heet '**STM32 Virtual COM poort**', driver is te downloaden onder http://www.navmantech.com/aumarketing/EDM/Support/Magellan/VCP_V1.3.1_Setup_x64.exe
